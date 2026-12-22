@@ -43,8 +43,8 @@
     "@eslint/js": "10.0.1",
     "@types/jasmine": "6.0.0",
     "@types/luxon": "3.7.6",
-    "angular-eslint": "22.8.0",
-    "eslint": "10.16.0",
+    "angular-eslint": "22.9.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "istanbul-lib-instrument": "6.0.3",
@@ -56,9 +56,8 @@
     "karma-jasmine-html-reporter": "2.3.0",
     "mkdirp": "3.0.1",
     "ng-packagr": "22.3.0",
-    "ngssm-schematics": "22.0.1",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0"
+    "typescript-eslint": "8.77.0"
   }
 }
